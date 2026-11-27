@@ -1,0 +1,35 @@
+Portfólio Pessoal – Bruna Matos
+1. Sobre o Projeto
+Este projeto consiste no desenvolvimento de um portfólio pessoal, utilizando HTML5, CSS3, JavaScript e Bootstrap.
+O objetivo é apresentar minhas habilidades, conhecimentos adquiridos durante o Ensino Médio, tendências tecnológicas e projetos desenvolvidos na área de Tecnologia da Informação.
+2. Tecnologias Utilizadas
+HTML5
+CSS3
+JavaScript
+Bootstrap
+LocalStorage
+EmailJS
+3. Armazenamento de Dados – LocalStorage
+O projeto utiliza a API LocalStorage do JavaScript para armazenar localmente as mensagens enviadas pelo formulário de contato.
+As informações são armazenadas no formato JSON, permitindo realizar as operações CRUD:
+Create: cadastrar mensagens.
+Read: visualizar mensagens.
+Update: atualizar mensagens.
+Delete: excluir mensagens.
+4. Automação do Formulário – EmailJS
+A ferramenta escolhida para a automação do formulário foi o EmailJS.
+Ela permite enviar notificações diretamente para o e-mail configurado, sem a necessidade de desenvolver um servidor próprio.
+Quando um visitante preenche e envia o formulário de contato, o sistema realiza o envio da mensagem por meio da integração com o EmailJS.
+A escolha dessa ferramenta ocorreu pela facilidade de integração com JavaScript e pela possibilidade de realizar o envio de e-mails diretamente pelo formulário.
+5. Área Administrativa
+O projeto ainda não possui um painel administrativo implementado.
+A área administrativa está prevista para permitir o gerenciamento das mensagens recebidas pelo formulário de contato, utilizando as operações CRUD (cadastro, visualização, edição e exclusão) por meio do LocalStorage.
+6. Como Executar o Projeto
+Baixe ou extraia os arquivos do projeto.
+Abra a pasta no Visual Studio Code.
+Abra o arquivo index.html no navegador.
+Navegue pelas seções do portfólio e teste o formulário de contato.
+7. Desenvolvido por
+Bruna Matos
+ 
+ 
